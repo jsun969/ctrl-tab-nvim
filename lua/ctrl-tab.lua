@@ -108,6 +108,7 @@ local function open(bufs)
   })
   vim.wo[win].wrap = false
   vim.wo[win].cursorline = true
+  vim.wo[win].cursorlineopt = "line"
   vim.wo[win].winhighlight = "CursorLine:PmenuSel"
   return win
 end
